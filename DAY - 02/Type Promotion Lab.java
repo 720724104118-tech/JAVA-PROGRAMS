@@ -1,4 +1,3 @@
-
 class TypePromotion {
 
     static void show(Object o) {
