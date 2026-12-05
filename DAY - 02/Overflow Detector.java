@@ -1,4 +1,3 @@
-
 class SafeMath {
 
     static long add(int a, int b) {
