@@ -1,4 +1,3 @@
-
 class Permissions {
 
     static int ENTER = 1;
