@@ -1,4 +1,3 @@
-
 class Billing {
 
     static long toPaise(String rupees) {
