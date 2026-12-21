@@ -1,15 +1,15 @@
-class Vehicle {
+class Vehicles {
 
-    Vehicle(String name) {
-        System.out.println("Vehicle Constructor");
+    Vehicles(String name) {
+        System.out.println("Vehicles Constructor");
     }
 
     void describe() {
-        System.out.println("Vehicle Description");
+        System.out.println("Vehicles Description");
     }
 }
 
-class Car extends Vehicle {
+class Car extends Vehicles {
 
     int wheels = 4;
 
