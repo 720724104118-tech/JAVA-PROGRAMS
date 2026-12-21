@@ -121,13 +121,3 @@ class Report {
         r3.display();
     }
 }
-
-/*
-Builder Pattern is preferred when there are many optional fields.
-
-Reasons:
-1. More readable.
-2. Avoids many constructors.
-3. Easy to set optional values.
-4. Reduces confusion about argument order.
-*/
