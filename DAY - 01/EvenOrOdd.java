@@ -1,4 +1,4 @@
-class Main {
+class EvenOrOdd {
     public static void main(String[] args) {
         int n = 7;
 
